@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETE",
+  "configurations": 280,
+  "scenes": 10,
+  "features": 15,
+  "within_stratum_rows": 2520,
+  "matched_scene_pair_q_mode_rows": {
+    "same_gpu": 140,
+    "same_gpu_session": 136
+  },
+  "correlations_exploratory": true,
+  "p_values_computed": false,
+  "predictive_validation_performed": false,
+  "GPU_computation": false,
+  "output_sha256": {
+    "CONFIGURATION_MEANS_280.csv": "361ed83b4e65ad2f0e37763d2c9d3921387d79613d25c0e8a24096b726ff3bad",
+    "WITHIN_STRATUM_CORRELATIONS.csv": "b122723359dbd5c8756547fe2e95a77f892678eb4d5351ea57eeb6b55ec1a1ec",
+    "CORRELATION_SUMMARY.csv": "3a6a494fb04f0e2ad2afc7f1e12b0733d43f1a740179877a8bfd57991be0f736",
+    "HARDWARE_MATCHED_SCENE_DIFFERENCES.csv": "e991f32e3db11a423a7cf9ff35106864715c518b1beb949cfd881c4a01ff2d67",
+    "HARDWARE_MATCHED_CONCORDANCE.csv": "c5d6c44281dffb195ac28c401032b25df2a74fce138a6b373f25ebf261df8474"
+  }
+}
