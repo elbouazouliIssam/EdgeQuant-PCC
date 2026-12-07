@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETE",
+  "scenes": 2,
+  "posQ": [
+    8,
+    32,
+    512
+  ],
+  "strategies": [
+    "FP32",
+    "FP16-C",
+    "FP16-G",
+    "INT8-H"
+  ],
+  "energy_chains": 72,
+  "matched_rounds": 18,
+  "configurations": 24,
+  "geometry_identity": true,
+  "cdf_identity": true,
+  "INT8_scope": "Partial hybrid FP16-C + INT8 W8A8",
+  "quality_basis": "Exact reconstructed geometry identity",
+  "GPU_computation": false,
+  "energy_source_sha256": "e5820ec5de14fbceed4dde807a4e4118d17ee3e59ad2158690960558220a5cb7",
+  "functional_source_sha256": "5211fd5b44be23c3d7f817702b9dcf082e12e8a6a460098e8a89302f448fdeec",
+  "output_sha256": {
+    "F1_GAINS_BY_POSQ.csv": "b33ae952058fe366c1975510be37dfd6bb37bd66a94cd5cff9b73422d4827636",
+    "F1_PAIRED_RESULTS.csv": "82bce371ea1bb661677097753bd4398d876cfdcd555c248a695caffd7f4f903f",
+    "F1_CONFIGURATIONS_AND_PARETO.csv": "1293ec2c5ef78aac0495c541a1d7dfbf819d1d69a783d19bf5b863f2339580b9",
+    "F1_INT8_OVERHEAD_VS_C.csv": "a2298328e62cecd86d8775d78df60a9fbc9e24e8377b9b301f6cf2b07d773901"
+  }
+}
