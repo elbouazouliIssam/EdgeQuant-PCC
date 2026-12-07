@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETE",
+  "scenes": 10,
+  "configurations": 70,
+  "paired_comparisons": 1400,
+  "source_units": {
+    "KITTI": "m",
+    "Ford": "mm"
+  },
+  "descriptor_units": "m",
+  "local_PCA_K_including_query": 30,
+  "grid_sizes_m": [
+    0.1,
+    0.5
+  ],
+  "grid_anchor": "scene coordinate minima",
+  "geometry_and_cdf_reference_matches": 70,
+  "GPU_computation": false,
+  "predictive_validation_performed": false,
+  "workload_file_sha256": "3c2d59de0f3450467ea69348e7ba8b189da0336e13cfab0bbdd1e80fd81686de",
+  "output_sha256": {
+    "SCENE_DESCRIPTORS_10.csv": "383617261cef163bbc8d84437d04f28a2c13bcdfe98822d5e78fcbc63cfb0504",
+    "CONFIGURATION_DESCRIPTORS_70.csv": "96fe23d764477ab163e533da44a9c7b554830db37bfa2145671255fa7fcca333",
+    "PAIRED_GAINS_WITH_DESCRIPTORS_1400.csv": "7d11b80592a2ae390108161b6237ac34ac1a5a0afd6f951183f07deedf0c6485"
+  }
+}
