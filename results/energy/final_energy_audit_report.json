@@ -1,0 +1,23 @@
+{
+    "status": "COMPLETE",
+    "scenes": 10,
+    "functional_configurations": 350,
+    "energy_chains": 1750,
+    "energy_blocks": 3500,
+    "matched_rounds": 350,
+    "paired_comparisons": 1400,
+    "physical_gpu_count": 6,
+    "geometry_identity": true,
+    "bitstream_reference_identity": true,
+    "energy_power_consistency": true,
+    "matched_gpu_comparisons": true,
+    "block_chain_provenance": true,
+    "operation_normalization": true,
+    "max_energy_identity_error_pp": 5.412337245047638e-14,
+    "output_sha256": {
+        "ALL_1750_ENERGY_CHAINS.csv": "529542855021dd8ccc2b64cb0c5871c44fb07be3954341adff3ee1319e0ef4ac",
+        "ALL_3500_ENERGY_BLOCKS.csv": "8e2531ce3d59d55ab2af439f5168e2e3fa5440ce24c3aacfa9f8f95bcb8d154a",
+        "ALL_1400_PAIRED_COMPARISONS.csv": "247752379a217338d824f8c3b5e925e2910eb3a353f0c02f442e77dbbcb0af67"
+    },
+    "GPU_computation": false
+}
