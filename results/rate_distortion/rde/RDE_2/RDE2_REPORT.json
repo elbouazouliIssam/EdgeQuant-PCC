@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETE",
+  "scenes": 10,
+  "configurations": 350,
+  "same_quality_conditions": 70,
+  "rate_budgets_percent": [
+    0.0,
+    0.01,
+    0.05,
+    0.1
+  ],
+  "policies": 2,
+  "selection_rows": 560,
+  "exact_pareto_counts": {
+    "pareto_RE_same_q": 111,
+    "pareto_RET_same_q": 164,
+    "pareto_RDE_global": 111,
+    "pareto_RDET_global": 164
+  },
+  "global_distortion_objectives": "maximize D1 and D2 jointly within scene",
+  "selection": "min mean GPU energy subject to rate budget and optional no mean core slowdown",
+  "gain_definition": "ratio of configuration means relative to FP32 at same posQ",
+  "selection_is_retrospective_not_predictive": true,
+  "statistical_dominance_claimed": false,
+  "GPU_computation": false,
+  "input_sha256": "7104c958dfbaeee3693749f64dcfb170bcf5a3770fc67aa7769a599a10995a68",
+  "output_sha256": {
+    "RDE2_PARETO_CONFIGURATIONS_350.csv": "081f6082040766f20eb7a71bbdca1113a355b96cdda89df791f0cc449a775297",
+    "RDE2_PARETO_COUNTS.csv": "9dc80b8ffbd7b9472cfad52df4fa3e4a74030c190870ba333b51d0ce2fe24c25",
+    "RDE2_RATE_BUDGET_CHOICES_560.csv": "083e3b8c04fe19ff19c1bbbf6d116b50536198917c31a9c0cf507df994d22957",
+    "RDE2_RATE_BUDGET_SUMMARY.csv": "62ff2aefd72f037cdd898833afede4f38084e28389456a9049f408982df9b322"
+  }
+}
