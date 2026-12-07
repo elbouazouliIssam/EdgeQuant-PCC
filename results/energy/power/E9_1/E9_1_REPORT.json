@@ -1,0 +1,12 @@
+{
+    "status": "COMPLETE",
+    "scenes": 10,
+    "paired_comparisons": 1400,
+    "power_configurations": 280,
+    "peak_analysis_rows": 40,
+    "repetitions_per_configuration": 5,
+    "individual_figures": 10,
+    "error_bars": "sample standard deviation",
+    "GPU_computation": false,
+    "hardware_confounding_controlled": false
+}
