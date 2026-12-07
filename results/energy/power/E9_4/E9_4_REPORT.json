@@ -1,0 +1,13 @@
+{
+    "status": "COMPLETE",
+    "scenes": 10,
+    "full_chain_comparisons": 1400,
+    "encoder_comparisons": 1400,
+    "decoder_comparisons": 1400,
+    "total_decompositions": 4200,
+    "max_identity_error_pp": 6.661338147750939e-14,
+    "interaction_allocation": "symmetric",
+    "duration_metric": "block_latency_ms",
+    "GPU_computation": false,
+    "physical_causality_established": false
+}
