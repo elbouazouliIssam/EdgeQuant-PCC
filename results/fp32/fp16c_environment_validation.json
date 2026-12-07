@@ -1,0 +1,28 @@
+{
+    "session": "20261201_155107_297699",
+    "gpu_uuid": "GPU-device-01",
+    "dataset": "KITTI",
+    "scene": "000001",
+    "posQ": 16,
+    "precision": "FP16_SELECTIVE_C",
+    "bitstream_size_bytes": 119368,
+    "bitstream_sha256": "0150a39f626966ed4e5c624d59f56f7ad98fbcc904e56a418645f7da1038fff6",
+    "BPP": 7.940133701400206,
+    "geometry": {
+        "original_points": 120268,
+        "decoded_points": 118350,
+        "expected_voxels": 118350,
+        "decoded_voxels": 118350,
+        "voxel_identity": true,
+        "geometry_sha256": "8e44382dfc9532d02423b523fcaf4e76c36ae6bef934c15f968fa5b32c41a3e4"
+    },
+    "checks": {
+        "Bitstream size": true,
+        "Historical FP16 bitstream": true,
+        "Reference geometry": true,
+        "Voxel identity": true,
+        "Voxel count": true,
+        "Original point count": true
+    },
+    "status": "PASS"
+}

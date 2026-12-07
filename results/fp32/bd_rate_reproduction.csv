@@ -1,0 +1,5 @@
+Dataset,Metric,Reference,Evaluated,BD_Rate_percent,PSNR_min,PSNR_max,Reference_type
+KITTI,D1_PSNR,Original RENO,Our RENO FP32,-0.0006614931151955362,51.94365,88.1198,Same scenes - original CSV
+KITTI,D2_PSNR,Original RENO,Our RENO FP32,-0.0007108782539969877,56.52855,92.89965,Same scenes - original CSV
+Ford,D1_PSNR,Original RENO,Our RENO FP32,62.711727078680454,52.09,82.1373,Digitized - different evaluation set
+Ford,D2_PSNR,Original RENO,Our RENO FP32,61.04753143190794,56.73,86.9032,Digitized - different evaluation set
