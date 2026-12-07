@@ -1,0 +1,11 @@
+dataset,scene,spatial_settings,precision_modes,quality_configurations,energy_chains,energy_blocks
+Ford,Ford_02_vox1mm-0100,7,5,35,175,350
+Ford,Ford_02_vox1mm-0150,7,5,35,175,350
+Ford,Ford_03_vox1mm-0200,7,5,35,175,350
+Ford,Ford_03_vox1mm-0900,7,5,35,175,350
+Ford,Ford_03_vox1mm-1650,7,5,35,175,350
+KITTI,000001,7,5,35,175,350
+KITTI,000002,7,5,35,175,350
+KITTI,001000,7,5,35,175,350
+KITTI,004000,7,5,35,175,350
+KITTI,006000,7,5,35,175,350

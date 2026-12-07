@@ -1,0 +1,14 @@
+\begin{tabular}{lllllll}
+\toprule
+Module & FP32 & A & B & C & G & H \\
+\midrule
+Prior ResNet & FP32 & FP16 & FP32 & FP16 & FP16 & FP16 \\
+Target ResNet & FP32 & FP32 & FP16 & FP16 & FP16 & FP16 \\
+Learned embeddings & FP32 & FP32 & FP32 & FP32 & FP16 & FP32 \\
+S0/S1 linear layers & FP32 & FP32 & FP32 & FP32 & FP16 & W8A8 \\
+Softmax & FP32 & FP32 & FP32 & FP32 & FP32 & FP32 \\
+CDF construction & Protected & Protected & Protected & Protected & Protected & Protected \\
+FOG/FCG geometry & Original & Original & Original & Original & Original & Original \\
+Arithmetic coding & Integer & Integer & Integer & Integer & Integer & Integer \\
+\bottomrule
+\end{tabular}

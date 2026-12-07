@@ -1,0 +1,6 @@
+Campaign,Scenes,posQ settings,Modes,Repetitions,Chains
+Main FP16 (initial subset),4,7,5,5,700
+Main FP16 (final),10,7,5,5,1750
+INT8 pilot,1,2,4,3,24
+INT8 validation,2,3,4,3,72
+Direct layer ablation,1,1,12,3,36
