@@ -1,0 +1,25 @@
+{
+  "status": "COMPLETE",
+  "scenes": 10,
+  "conditions_per_policy_method": 70,
+  "rate_budget_percent": 0.05,
+  "quality_loss_dB": 0,
+  "folds": 10,
+  "training_scenes_per_fold": 9,
+  "decision_rows": 980,
+  "training_constraint": "all training scenes must meet rate, nonincreasing mean energy and optional nonincreasing mean core latency",
+  "test_outcome_used_for_rule": false,
+  "test_fallback": false,
+  "oracle_is_retrospective": true,
+  "new_independent_sequence_validation": false,
+  "gain_definition": "ratios of configuration means; equal condition weights",
+  "GPU_computation": false,
+  "input_sha256": "081f6082040766f20eb7a71bbdca1113a355b96cdda89df791f0cc449a775297",
+  "output_sha256": {
+    "RDE4_EVALUATED_DECISIONS.csv": "161a5da2b4e633c919680e9a0eaff985f615471209be5eee58eb55f718dee79e",
+    "RDE4_POLICY_SUMMARY.csv": "57ce9edddddcba7b4fc2c7b180201a7f422ca5cb890b3c205939161a4db3e5eb",
+    "RDE4_POLICY_BY_POSQ.csv": "04d1ae9043aca283d64285f42d75152da7f27749fa9fb1cca7f6ee258118c2b3",
+    "RDE4_LOSO_RULES.csv": "94255cd631f9e6cc4a9a1ab1079aafc4d68c0cf576e236607f6eb141b58d4665",
+    "RDE4_FINAL_RULE.csv": "c02d8657ce4837e9c4aead666320a073e089bc405d48a2ec45e9db5aa265bb56"
+  }
+}

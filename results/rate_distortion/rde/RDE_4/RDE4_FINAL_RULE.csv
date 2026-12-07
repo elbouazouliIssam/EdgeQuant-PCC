@@ -1,0 +1,15 @@
+posQ,mode,policy
+8,FP16_GLOBAL_PROTECTED,energy_first
+16,FP16_SELECTIVE_C,energy_first
+32,FP16_GLOBAL_PROTECTED,energy_first
+64,FP16_GLOBAL_PROTECTED,energy_first
+128,FP16_SELECTIVE_C,energy_first
+256,FP16_SELECTIVE_C,energy_first
+512,FP16_SELECTIVE_C,energy_first
+8,FP16_GLOBAL_PROTECTED,energy_no_mean_slowdown
+16,FP16_SELECTIVE_C,energy_no_mean_slowdown
+32,FP16_GLOBAL_PROTECTED,energy_no_mean_slowdown
+64,FP32,energy_no_mean_slowdown
+128,FP32,energy_no_mean_slowdown
+256,FP32,energy_no_mean_slowdown
+512,FP32,energy_no_mean_slowdown
