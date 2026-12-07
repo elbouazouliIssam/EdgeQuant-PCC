@@ -1,0 +1,4 @@
+# Analysis environment. The GPU codec stack is described in docs/experimental_setup.md.
+numpy==1.26.4
+open3d==0.20.0
+nvidia-ml-py==13.615.71

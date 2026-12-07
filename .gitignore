@@ -1,0 +1,45 @@
+# Build and runtime outputs
+__pycache__/
+*.py[cod]
+*.so
+*.dll
+*.dylib
+*.exe
+build/
+dist/
+.venv/
+venv/
+.env
+.env.*
+.cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local experiments and third-party artifacts
+runs/
+checkpoints/
+weights/
+data/*
+!data/README.md
+*.ply
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.zip
+*.rar
+*.log
+*.tmp
+*.aria2
+
+# LaTeX intermediates
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+
+.DS_Store
+Thumbs.db
