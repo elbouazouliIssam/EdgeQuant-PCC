@@ -1,0 +1,49 @@
+{
+    "status": "COMPLETE",
+    "scenes": 10,
+    "target_configurations": 350,
+    "reusable_functional_configurations": 158,
+    "pending_functional_configurations": 192,
+    "available_energy_chains": 754,
+    "target_energy_chains": 1750,
+    "minimum_missing_energy_chains": 996,
+    "scripts": [
+        {
+            "name": "Functional audit",
+            "path": "drive-copy/EdgeQuant-PCC/RENO-main/runs/FP16_MODULAR_ENERGY/SOURCE_AUDIT/20261202_195158_473853/SOURCES/audit_quantization_general.py",
+            "exists": true,
+            "sha256": "3243688626b74191d52a05e71dba987e2806cf4c730873471f9ba991b6dc8f0a"
+        },
+        {
+            "name": "P3 energy measurement",
+            "path": "drive-copy/EdgeQuant-PCC/RENO-main/runs/FP16_MODULAR_ENERGY/SOURCE_AUDIT/20261202_195158_473853/SOURCES/measure_energy_precision_p3.py",
+            "exists": true,
+            "sha256": "3a13dda8b83b94629a36b54c5a0f9ae043f8ba538072079123adef2fbf912607"
+        },
+        {
+            "name": "Geometry verification",
+            "path": "drive-copy/EdgeQuant-PCC/RENO-main/runs/FP16_MODULAR_ENERGY/SOURCE_AUDIT/20261202_195158_473853/SOURCES/verify_rd_geometry.py",
+            "exists": true,
+            "sha256": "bd726719aad2e152dcfe9b35aa90e0ade2cae33c4f2641beededd750d83d099c"
+        },
+        {
+            "name": "Precision profiler",
+            "path": "drive-copy/EdgeQuant-PCC/RENO-main/runs/FP16_MODULAR_ENERGY/TOOLS/measure_energy_modular_fp16.py",
+            "exists": true,
+            "sha256": "7c0f05eddcedd67a17d282ac151df7e64777be66622edef3e9c8ef824ae07397"
+        },
+        {
+            "name": "Independent functional validator",
+            "path": "drive-copy/EdgeQuant-PCC/RENO-main/runs/FP16_MODULAR_ENERGY/TOOLS/validate_independent_reno.py",
+            "exists": true,
+            "sha256": "5159060ca1ce2eb37f7900d44582852a057ac9c91ca11ab3b5eccb784d0b99a3"
+        },
+        {
+            "name": "Independent energy runner",
+            "path": "drive-copy/EdgeQuant-PCC/RENO-main/runs/FP16_MODULAR_ENERGY/TOOLS/run_independent_energy_p3.py",
+            "exists": true,
+            "sha256": "22b267d5bca833ba8768ad0913a105e431460a49bbc39804a6c62a14a0b83862"
+        }
+    ],
+    "GPU_computation": false
+}
