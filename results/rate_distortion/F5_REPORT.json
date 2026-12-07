@@ -1,0 +1,40 @@
+{
+  "status": "COMPLETE",
+  "source_audit_checks": 83,
+  "figures": 6,
+  "tables": 7,
+  "formats": [
+    "PNG",
+    "PDF",
+    "SVG",
+    "CSV"
+  ],
+  "GPU_computation": false,
+  "output_sha256": {
+    "FIGURES/F01_Rate_Distortion.pdf": "9edf8542df7726dbeec16f5a9fb13d45e927fb9e5026a93641cad925e869c3e2",
+    "FIGURES/F01_Rate_Distortion.png": "3198035930428544883ab7c46241bcfcbc4138f1b085fec37c10984e57a168d0",
+    "FIGURES/F01_Rate_Distortion.svg": "09fe48099a4f63f86638036f6a62f6e4316a95ba60ca6a1d752def9909021215",
+    "FIGURES/F02_Energy_Distortion.pdf": "1a9d49e1412795348f7890f221fb579e4f46900e00e488092f48ff64a63d74c3",
+    "FIGURES/F02_Energy_Distortion.png": "9d15e458de11f99d1507b4f693661c6f6236c19ab304b3a37c05ab2d2b1740e1",
+    "FIGURES/F02_Energy_Distortion.svg": "a068f9171e8da4328a089c1b1e67493a16648f91ff3a3d1c078a352bf17a30ce",
+    "FIGURES/F03_Operating_Conditions.pdf": "c1a852d9f1cb24777982c97bc8f578372b7367407c93182784b77b669c2f9dcb",
+    "FIGURES/F03_Operating_Conditions.png": "c110711e28a08d0cf1483b14d0a969a484a56e4435dd37c41be6d08bde2bff78",
+    "FIGURES/F03_Operating_Conditions.svg": "809981e484fc0e1fe0a7932f7ac6ba838cf59e74fdcbceb6e6ac9c5810eeab2f",
+    "FIGURES/F04_INT8_Comparison.pdf": "0d3712b5e9ecb69537132e5df13f032874a2129b457fbaa66ae4be261af4f258",
+    "FIGURES/F04_INT8_Comparison.png": "dc2428f09c0ebbfed585faa94f07d8783d6800f7c90fe6668246bde3d7f3dd0f",
+    "FIGURES/F04_INT8_Comparison.svg": "a601b3d6138255d01e8962e4de11576732f5411e0ff006aa1db440d940fd61c5",
+    "FIGURES/F05_Bootstrap_Intervals.pdf": "9515e6afbbe93395f5e3367b02151acd7692b3ab237192b7925f960eb2a4ef5c",
+    "FIGURES/F05_Bootstrap_Intervals.png": "41c049a6ede20c1085e59f9fa999e982cfb63832d7b980b01747941c660ff5d7",
+    "FIGURES/F05_Bootstrap_Intervals.svg": "aa3c7f86e7e79e4dc0ec9a92d9239b5fa31246811cef00ac9fdce56da9fabcf7",
+    "FIGURES/F06_Final_Policy.pdf": "dab3a8e46fe4c0481c49dee23693f1ffe4b0b035ff2dfbd95b87c018bcc1f87c",
+    "FIGURES/F06_Final_Policy.png": "1bde529bf8f39b0acc91f4e606b5c26e72b09a72e7259d7bc6893740b5af6f64",
+    "FIGURES/F06_Final_Policy.svg": "fbfe51c1e7d5245116183f428958dfacd45f2f875792d146e6c4bc0db67533b5",
+    "TABLES/T01_BD_Performance.csv": "36bb533a6cf8b4cef2ea5005eba36b23f8d4e0aa3297b4921a50a688dc3cd4bc",
+    "TABLES/T02_Gains_By_PosQ.csv": "2bf4968e9a9459114095ed809dd8628882575dbbe43cc936855b080f865e0f0e",
+    "TABLES/T03_INT8_Comparison.csv": "59674fd65d341dbddb523eaaddbb25b0f3a7a14c00519078d68c7d146a3387a9",
+    "TABLES/T04_INT8_Overhead.csv": "2f5b65192f160d93a1789671ecf5164d78579e953c7f09b06e0ba8dab837403c",
+    "TABLES/T05_Bootstrap_Statistics.csv": "38e50beed0b8b5fe63e2e9d38845c74cfbca823c662c85e43695f0e1ae46ded2",
+    "TABLES/T06_Policy_Comparison.csv": "f27f1bbff93bf6a6d17ebc2d715ebd31a915e4ad47197f91ead9beec3ec89a8f",
+    "TABLES/T07_Final_Decision_Rule.csv": "c02d8657ce4837e9c4aead666320a073e089bc405d48a2ec45e9db5aa265bb56"
+  }
+}
