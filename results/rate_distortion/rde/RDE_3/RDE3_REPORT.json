@@ -1,0 +1,28 @@
+{
+  "status": "COMPLETE",
+  "scenes": 10,
+  "reference_conditions": 70,
+  "decisions": 840,
+  "quality_budgets_dB": [
+    0.0,
+    3.0,
+    6.0
+  ],
+  "rate_budget_percent": 0.05,
+  "baseline": "FP32 at reference posQ in same scene",
+  "quality_constraint": "both D1 and D2 at least reference minus budget",
+  "energy_constraint": "no increase vs reference FP32 mean",
+  "latency_constraint": "optional no mean core slowdown vs reference FP32",
+  "priority": [
+    "energy_first",
+    "rate_first"
+  ],
+  "numeric_only_quality_preserved": true,
+  "retrospective_not_predictive": true,
+  "GPU_computation": false,
+  "output_sha256": {
+    "RDE3_CHOICES_840.csv": "910fddbd359892c32f9e655adabc3db054d31d2b9ddd75325807de238e85b6f2",
+    "RDE3_SUMMARY.csv": "ba8fd153a7a21bac307da3c1914c045ff4a83022a4520d850f09e8cd9d9d9147",
+    "RDE3_BY_REFERENCE_POSQ.csv": "673ba5c79f7fc90319883ae2db33d1f364d948890c6c43e63eca84136b6d5852"
+  }
+}
