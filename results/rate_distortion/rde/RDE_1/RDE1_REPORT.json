@@ -1,0 +1,27 @@
+{
+  "status": "COMPLETE",
+  "scenes": 10,
+  "configurations": 350,
+  "paired_comparisons": 1400,
+  "BD_values": 240,
+  "same_posQ_comparisons": 280,
+  "interpolation": "PCHIP of natural-log cost versus PSNR",
+  "sensitivity": "piecewise log-linear interpolation",
+  "integration": "common observed PSNR range only; no extrapolation",
+  "aggregation": "arithmetic mean of per-scene BD values; equal weight per scene",
+  "energy": "arithmetic mean GPU energy per chain, 5 repeats",
+  "latency": "arithmetic mean core latency per chain, 5 repeats",
+  "negative_means_reduction": true,
+  "input_sha256": {
+    "energy_chains": "529542855021dd8ccc2b64cb0c5871c44fb07be3954341adff3ee1319e0ef4ac",
+    "paired": "247752379a217338d824f8c3b5e925e2910eb3a353f0c02f442e77dbbcb0af67",
+    "quality": "b2428510fad66e7e1cf21c57926cbbdc893a091c466f0a94b7f7374d809391e3"
+  },
+  "output_sha256": {
+    "RDE1_BD_BY_SCENE.csv": "240392d6d11be31b235cfeceb67701f565f936bd118116b23ffea29ac27dbeab",
+    "RDE1_BD_SUMMARY.csv": "c50b437413cd799839e5b2d36786e494fca9f4e4b48539727a0854c1c6a349c0",
+    "RDE1_MATCHED_POSQ.csv": "33a4a288566100e58b60d8e0b91f9dc661031c3b6bb111e9b13882a476b850a5",
+    "RDE1_CONFIGURATIONS_350.csv": "7104c958dfbaeee3693749f64dcfb170bcf5a3770fc67aa7769a599a10995a68"
+  },
+  "GPU_computation": false
+}
