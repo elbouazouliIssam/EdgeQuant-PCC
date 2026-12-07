@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "scenes": 10,
+  "configurations": 70,
+  "geometry_hash_matches": 70,
+  "cdf_count_matches": 70,
+  "base_bitstream_checks": 42,
+  "hierarchy_rows": 707,
+  "paired_comparisons": 1400,
+  "workload_definition": "CPU occupancy hierarchy and geometric neighbor pairs; not measured GPU operations",
+  "hardware_confounding_controlled": false,
+  "GPU_computation": false
+}
