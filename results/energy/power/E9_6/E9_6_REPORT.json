@@ -1,0 +1,16 @@
+{
+    "status": "COMPLETE",
+    "scenes": 10,
+    "main_paired_comparisons": 1400,
+    "repeatability_comparisons": 280,
+    "bootstrap_iterations": 10000,
+    "bootstrap_seed": 42,
+    "bootstrap_interval_percent": 95,
+    "scene_level_analysis": true,
+    "dataset_stratified_resampling": true,
+    "leave_one_scene_out_analysis": true,
+    "independent_scene_sampling_established": false,
+    "intervals_exploratory": true,
+    "multiple_comparison_correction": false,
+    "GPU_computation": false
+}
