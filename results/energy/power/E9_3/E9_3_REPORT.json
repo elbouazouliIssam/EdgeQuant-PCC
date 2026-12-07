@@ -1,0 +1,13 @@
+{
+    "status": "COMPLETE",
+    "scenes": 10,
+    "energy_blocks": 3500,
+    "encoder_blocks": 1750,
+    "decoder_blocks": 1750,
+    "stage_paired_comparisons": 2800,
+    "encoder_decoder_comparisons": 1400,
+    "individual_stage_peaks": 80,
+    "error_bars": "sample standard deviation",
+    "GPU_computation": false,
+    "physical_cause_established": false
+}
