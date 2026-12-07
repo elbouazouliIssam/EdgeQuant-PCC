@@ -1,0 +1,12 @@
+{
+    "status": "COMPLETE",
+    "main_comparisons": 1400,
+    "main_physical_GPUs": 6,
+    "repeatability_comparisons": 280,
+    "repeatability_physical_GPUs": 1,
+    "same_gpu_contrasts": 256,
+    "same_session_contrasts": 252,
+    "missing_combinations_interpolated": false,
+    "hardware_confounding_fully_eliminated": false,
+    "GPU_computation": false
+}
