@@ -1,0 +1,6 @@
+# PyTorch 2.2.1+cu118 and TorchSparse 2.1.0 must be provisioned separately.
+numpy==1.26.4
+open3d==0.20.0
+torchac==0.9.3
+nvidia-ml-py==13.615.71
+tqdm

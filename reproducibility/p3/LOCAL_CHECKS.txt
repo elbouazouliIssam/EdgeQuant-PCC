@@ -1,0 +1,11 @@
+Local verification (no GPU execution)
+- Historical P3 SHA-256: MATCH with stage1_experiment_config.json.
+- Six RENO source files: byte-for-byte MATCH between source audit and original RENO ZIP.
+- Historical verifier: recovered from source audit.
+- prepare.py using original RENO ZIP: PASS, all 11 source/license/asset hashes verified.
+- Python syntax: PASS for all Python files (one pre-existing invalid-escape warning in kit/op.py).
+- Historical P3 source patch applied to encoder and decoder and compiled: PASS.
+- Independent NumPy input voxel-grid check: 120268 points, 118350 unique voxels; SHA-256 8e44382dfc9532d02423b523fcaf4e76c36ae6bef934c15f968fa5b32c41a3e4, matches historical geometry reference. This does not test actual decoding.
+- Clean GPU installation and execution: NOT RUN.
+- Historical TorchSparse source revision/build fingerprint: NOT RECOVERED.
+- EdgeQuant-PCC publication commit: NOT AVAILABLE until maintainer commits the files.

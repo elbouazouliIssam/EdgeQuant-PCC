@@ -1,0 +1,17 @@
+{
+  "sources": {
+    "measure_energy_precision_p3.py": "3a13dda8b83b94629a36b54c5a0f9ae043f8ba538072079123adef2fbf912607",
+    "compress.py": "21dbe363df4805bf3cdbf6d2e822dee775b5e6245b38c3e4dc6724a8ba006efa",
+    "decompress.py": "e719b7424e81ff9c653fe8cbaeef34b20282e0c1cec05a361f46c980cc4a1333",
+    "network.py": "25a50bf3a2d1680c96e355514413908515a1b822365ac598e180497d4d1fc4c8",
+    "kit/io.py": "b752a657518689468a9d296190be954ef090a5cabdd7f9cfca1b1649e4386e5e",
+    "kit/nn.py": "578d9725603e782a699781cdc5ca9726d6da00e9cfaedfb57cb2a008c80bd0e4",
+    "kit/op.py": "c9890d59cd4fd3b850aeb44856465bb1118d45847fcb7e05d71c21d0bd0f10c5",
+    "verify_rd_geometry.py": "bd726719aad2e152dcfe9b35aa90e0ade2cae33c4f2641beededd750d83d099c",
+    "LICENSE_RENO": "76ca75db74b785dc905bf1c1a2dacae35778eed806c7c53421f00846b955eb0e"
+  },
+  "assets": {
+    "data/kittidet_examples/000001.ply": "4bc31e2e7357dce2ba2cf4cd7762519b6432af55d55a2e0e29f3341c2f20b997",
+    "model/KITTIDetection/ckpt.pt": "bfdd9472b641d0d3135b5ea92e13c8d41fd6748eaf171a2c7c5e59fec6623811"
+  }
+}

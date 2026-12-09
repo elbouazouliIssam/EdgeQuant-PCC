@@ -1,0 +1,22 @@
+{
+  "FP32": {
+    "bitstream_sha256": "917855148d2a0e5e69bca83c0cbb7117bc783eeae037507a6f430873c763cb59",
+    "bitstream_bytes": "119368",
+    "geometry_sha256": "8e44382dfc9532d02423b523fcaf4e76c36ae6bef934c15f968fa5b32c41a3e4",
+    "original_points": "120268",
+    "decoded_points": "118350",
+    "expected_voxels": "118350",
+    "decoded_voxels": "118350",
+    "BPP": "7.940133701400206"
+  },
+  "FP16_SELECTIVE_C": {
+    "bitstream_sha256": "0150a39f626966ed4e5c624d59f56f7ad98fbcc904e56a418645f7da1038fff6",
+    "bitstream_bytes": "119368",
+    "geometry_sha256": "8e44382dfc9532d02423b523fcaf4e76c36ae6bef934c15f968fa5b32c41a3e4",
+    "original_points": "120268",
+    "decoded_points": "118350",
+    "expected_voxels": "118350",
+    "decoded_voxels": "118350",
+    "BPP": "7.940133701400206"
+  }
+}

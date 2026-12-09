@@ -1,0 +1,40 @@
+{
+    "protocol": "P3_CPU_MEMORY_OUTPUT",
+    "script_sha256": "3a13dda8b83b94629a36b54c5a0f9ae043f8ba538072079123adef2fbf912607",
+    "stage": 1,
+    "scenes": [
+        [
+            "KITTI",
+            "000001"
+        ],
+        [
+            "KITTI",
+            "000002"
+        ],
+        [
+            "Ford",
+            "Ford_02_vox1mm-0100"
+        ],
+        [
+            "Ford",
+            "Ford_02_vox1mm-0150"
+        ]
+    ],
+    "posQ_values": [
+        16,
+        64
+    ],
+    "modes": [
+        "FP32",
+        "FP16_SELECTIVE_A",
+        "FP16_SELECTIVE_B",
+        "FP16_SELECTIVE_C",
+        "FP16_GLOBAL_PROTECTED"
+    ],
+    "repetitions": 5,
+    "warmup_samples": 5,
+    "minimum_block_duration_s": 10,
+    "planned_chains": 200,
+    "planned_rounds": 40,
+    "resume_policy": "Reuse complete validated rounds only. Do not pair measurements across GPUs or independent runtime sessions."
+}
